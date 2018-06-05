@@ -10,4 +10,4 @@ Screenshots can be seen below:
 
 ![](https://i.imgur.com/bLFoXDi.png)
 
-![](https://i.imgur.com/bLFoXDi.png)
+![](https://i.imgur.com/Q1axN3t.png)
