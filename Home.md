@@ -1,13 +1,14 @@
 Welcome to the Vertical-List-Maker wiki!
 
-This is my first real public project, as such it's both a learning experience and software I intend to use.
+The Windows Form Application takes a given text file and constructs a vertical list of all the words that it contains. The program allows the user to set a custom Whitelist to include only wanted characters, the ability to make specific whitelisted characters newline triggers. 
+In addition to the ability to remove all duplicate strings.
 
-The purpose of the program is to take a given text document containing any string of words, numbers, etc. Before arranging them all into a vertical list. There is a character white-list that allows on certainly characters to be added to the final list, and specific characters can be specified as newline triggers for the list.
-
-The original reason I built this program was for reading data. However, I've found myself needing data to be arranged in vertical lists many times in the past. Therefore I decided to build this.
+The purpose of this program is to streamline sorting data and gathering specific types from large and unorganized strings that would otherwise take hours to sort.
 
 Screenshots can be seen below:
 
-![](https://i.imgur.com/bLFoXDi.png)
+![](https://i.imgur.com/5OZTngv.png)
 
-![](https://i.imgur.com/Q1axN3t.png)
+![](https://i.imgur.com/H6dRkkD.png)
+
+![](https://i.imgur.com/XgLWXjy.png)
