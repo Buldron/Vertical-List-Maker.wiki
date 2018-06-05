@@ -7,5 +7,7 @@ The purpose of the program is to take a given text document containing any strin
 The original reason I built this program was for reading data. However, I've found myself needing data to be arranged in vertical lists many times in the past. Therefore I decided to build this.
 
 Screenshots can be seen below:
+
 ![](https://i.imgur.com/bLFoXDi.png)
+
 ![](https://i.imgur.com/bLFoXDi.png)
